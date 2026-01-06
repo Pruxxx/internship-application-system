@@ -1,0 +1,22 @@
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+bin/
+
+# Java build (Maven/Gradle)
+target/
+.gradle/
+build/
+
+# IntelliJ / VSCode (optional)
+.idea/
+.vscode/
